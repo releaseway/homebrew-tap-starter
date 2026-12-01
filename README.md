@@ -101,6 +101,11 @@ Your existing release process can remain in place.
 an action to publish immutable GitHub Releases. Release-asset Formulae require a
 published immutable release.
 
+For a native job that needs dedicated capacity, set `runner-overrides` in the
+product's `publish.yml` call at a supporting revision. The starter tap's CI
+audits Formula recipes. Native receipts come from the product's publish run.
+[Homebrew runner selection guide](https://github.com/releaseway/homebrew-actions/blob/main/docs/packaging-platforms.md#select-a-native-validation-runner)
+
 ## Configure tap write access
 
 The product workflow needs a credential with write access to this tap. One option
