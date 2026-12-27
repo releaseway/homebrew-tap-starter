@@ -17,7 +17,7 @@ jobs:
   delete:
     permissions:
       contents: write
-    uses: releaseway/homebrew-actions/.github/workflows/tap-delete.yml@4ae725a5d94aa0eab7dc8a913011c4231fd38349 # v0.6.1
+    uses: releaseway/homebrew-actions/.github/workflows/tap-delete.yml@8af89f0c59c3bdfcf31afcc8e6d1c2e659f52690 # v0.8.0
     with:
       formula: ${{ inputs.formula }}
       dry-run: ${{ inputs.dry-run }}
